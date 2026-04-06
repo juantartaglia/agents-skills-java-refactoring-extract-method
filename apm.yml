@@ -1,0 +1,7 @@
+name: java-refactoring-extract-method
+version: 1.0.0
+description: Java refactoring guidance focused on extract method techniques and code clarity improvements.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
